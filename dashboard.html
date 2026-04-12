@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>داشبورد مدیریت</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <style>
+    </style>
+</head>
+<body>
+<nav>
+    <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">🅿</div>
+    <div class="nav-logo-text">پارک<span> نوی دایکندی</span></div>
+    </a>
+<ul>
+    <li><a href="index.html">خانه</a></li>
+    <li><a href="features.html">امکانات</a></li>
+    <li><a href="zones.html">پارکینگ‌ها</a></li>
+    <li><a href="pricing.html">هزینه‌ها</a></li>
+    <li><a href="about.html">درباره ما</a></li>
+    <li><a href="contact.html">تماس</a></li>
+    <li><a href="dashboard.html" class="active">داشبورد</a></li>
+    <li><a href="receipt.html">رسید</a></li>
+</ul>
+    <div class="nav-actions">
+        <a href="login.html" class="btn-ghost">ورود</a>
+        <a href="signup.html" class="btn-primary">ثبت‌نام ←</a>
+    </div>
+</nav>
+
+<div class="page-header">
+    <h1>📊 داشبورد مدیریت</h1>
+    <p>گزارش‌های لحظه‌ای و تحلیل عملکرد پارکینگ</p>
+</div>
+
+<div class="container" style="padding: 2rem 5%">
+    <!-- نقش‌های کاربری (نمایش استاتیک) -->
+    <div class="role-badge">
+    <span class="badge-item" style="background:var(--primary);color:white;">👑 مدیر سیستم</span>
+    <span class="badge-item">🎫 اپراتور</span>
+    <span class="badge-item">🚗 کاربر عادی</span>
+    </div>
+
+    <!-- آمار -->
+    <div class="dashboard-stats">
+        <div class="stat-card"><div class="stat-number">۱</div><div>پارکینگ فعال</div></div>
+        <div class="stat-card"><div class="stat-number">۲۰۰</div><div>ظرفیت کل</div></div>
+        <div class="stat-card"><div class="stat-number">۱۴۰</div><div>جای خالی</div></div>
+        <div class="stat-card"><div class="stat-number">۵۰۰+</div><div>کاربران فعال</div></div>
+    </div>
+
+    <!-- گزارش‌ها -->
+    <div class="reports-grid">
+    <div class="report-box">
+        <h3>📈 گزارش درآمد ماهانه</h3>
+        <table>
+        <thead><tr><th>ماه</th><th>درآمد</th><th>تغییرات</th></tr></thead>
+        <tbody>
+            <tr><td>حمل ۱۴۰۵</td><td>۲۶,۸۰۰ افغانی</td><td style="color:green;">▲ ۸٪</td></tr>
+            <tr><td>ثور ۱۴۰۵</td><td>۲۴,۲۰۰ افغانی</td><td style="color:green;">▲ ۵٪</td></tr>
+            <tr><td>جوزا ۱۴۰۵</td><td>۲۳,۰۰۰ افغانی</td><td style="color:red;">▼ ۲٪</td></tr>
+        </tbody>
+        </table>
+    </div>
+
+    <div class="report-box">
+        <h3>🚗 تردد وسایل نقلیه</h3>
+        <table>
+        <thead><tr><th>نوع وسیله</th><th>تعداد</th><th>درصد</th></tr></thead>
+        <tbody>
+            <tr><td>سواری</td><td>۳۴۵</td><td>۶۹٪</td></tr>
+            <tr><td>موتور</td><td>۱۲۰</td><td>۲۴٪</td></tr>
+            <tr><td>باربری</td><td>۲۵</td><td>۵٪</td></tr>
+            <tr><td>خودرو برقی</td><td>۱۰</td><td>۲٪</td></tr>
+        </tbody>
+        </table>
+    </div>
+    </div>
+
+    <!-- لیست خودروهای پارک شده -->
+    <div class="report-box" style="margin-top:1rem;">
+    <h3>🅿 خودروهای پارک شده (لحظه‌ای)</h3>
+    <table>
+        <thead><tr><th>شماره پلاک</th><th>نوع</th><th>زمان ورود</th><th>جای پارک</th><th>وضعیت</th></tr></thead>
+        <tbody>
+        <tr><td>ک ۱۲۳ ۴۵۶</td><td>سواری</td><td>۰۸:۳۰</td><td>A-۱۲</td><td style="color:green;">فعال</td></tr>
+        <tr><td>ب ۷۸۹ ۱۰۱</td><td>موتور</td><td>۰۹:۰۰</td><td>B-۰۴</td><td style="color:green;">فعال</td></tr>
+        <tr><td>ت ۴۵۶ ۷۸۹</td><td>سواری</td><td>۱۰:۱۵</td><td>C-۰۸</td><td style="color:green;">فعال</td></tr>
+        </tbody>
+    </table>
+    </div>
+</div>
+
+
+<footer>
+    <div class="footer-grid">
+    <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="color:white">
+        <div class="nav-logo-icon">🅿</div>
+        <div class="nav-logo-text" style="color:white">پارک<span style="color:var(--secondary)"> نوی دایکندی</span></div>
+        </a>
+        <p>سیستم هوشمند مدیریت پارکینگ عمومی.</p>
+        <div class="social-links"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📷</a></div>
+    </div>
+        <div class="footer-col"><h4>صفحات</h4><ul><li><a href="index.html">خانه</a></li><li><a href="features.html">امکانات</a></li><li><a href="zones.html">پارکینگ‌ها</a></li><li><a href="pricing.html">هزینه ها</a></li><li><a href="about.html">درباره ما</a></li><li><a href="contact.html">تماس</a></li><li><a href="dashboard.html">داشبورد</a></li></ul></div>
+        <div class="footer-col"><h4>حساب</h4><ul><li><a href="login.html">ورود</a></li><li><a href="signup.html">ثبت‌نام</a></li></ul></div>
+        <div class="footer-col"><h4>پشتیبانی</h4><ul><li><a href="contact.html">تماس</a></li><li><a href="#">قوانین</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© پارک‌ نوی دایکندی</span><span>📞 ۰۷۰۱۰۲۰۹۶۳</span></div>
+</footer>
+
+</body>
+</html>

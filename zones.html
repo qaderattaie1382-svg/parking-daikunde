@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>پارکینگ  — پارک‌ نوی دایکندی </title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">🅿</div>
+    <div class="nav-logo-text">پارک<span> نوی دایکندی </span></div>
+  </a>
+  <ul>
+    <li><a href="index.html">خانه</a></li>
+    <li><a href="features.html">امکانات</a></li>
+    <li><a href="zones.html" class="active">پارکینگ‌ها</a></li>
+    <li><a href="pricing.html">هزینه ها</a></li>
+    <li><a href="about.html">درباره ما</a></li>
+    <li><a href="contact.html">تماس</a></li>
+    <li><a href="dashboard.html">داشبورد</a></li>
+    <li><a href="receipt.html">رسید</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="login.html"  class="btn-ghost">ورود</a>
+    <a href="signup.html" class="btn-primary">ثبت‌نام ←</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>📍پارکینگ‌ نوی دایکندی</h1>
+  <p>اطلاعات زنده ظرفیت و رزرو آنلاین</p>
+</div>
+
+<div class="zones-layout">
+  <!-- SIDEBAR FILTER -->
+  <aside class="filter-sidebar">
+    <div class="filter-box">
+      <h3>🔍 جستجو</h3>
+      <input type="text" class="search-input" placeholder="نام یا آدرس..."/>
+    </div>
+    <div class="filter-box">
+      <h3>📊 وضعیت</h3>
+      <div class="filter-option"><input type="checkbox" checked/><label>🟢 جای خالی دارد</label></div>
+      <div class="filter-option"><input type="checkbox" checked/><label>🟡 نیمه پر</label></div>
+      <div class="filter-option"><input type="checkbox"/><label>🔴 تقریباً پر</label></div>
+    </div>
+    <div class="filter-box">
+      <h3>🚗 نوع وسیله</h3>
+      <div class="filter-option"><input type="checkbox" checked/><label>سواری</label></div>
+      <div class="filter-option"><input type="checkbox" checked/><label>موتورسیکلت</label></div>
+      <div class="filter-option"><input type="checkbox"/><label>⚡ خودروی برقی</label></div>
+      <div class="filter-option"><input type="checkbox"/><label>♿ معلولین</label></div>
+    </div>
+    <div class="filter-box">
+      <h3>💰 هزینه ساعتی</h3>
+      <div class="filter-option"><input type="checkbox" checked/><label>زیر ۲۰ افغانی </label></div>
+      <div class="filter-option"><input type="checkbox" checked/><label>۲۰–۵۰ افغانی</label></div>
+      <div class="filter-option"><input type="checkbox"/><label>بالای ۵۰  افغانی </label></div>
+    </div>
+  </aside>
+
+  <!-- ZONES LIST -->
+  <main>
+    <div class="status-tabs">
+      <div class="status-tab active">همه (۱)</div>
+      <div class="status-tab">🟢 خالی</div>
+      <div class="status-tab">🟡 نیمه‌پر</div>
+      <div class="status-tab">🔴 پر</div>
+    </div>
+
+    <!-- CARD  -->
+    <div class="zone-card-full sg">
+      <img class="zone-card-img" src="./img/laryssa-ares-ky1Pd0Sa-3Q-unsplash.jpg" alt="پارکینگ نوی دایکندی"/>
+      <div class="zone-card-body">
+
+      <div class="zone-info-row">
+        <span class="zone-info-tag">⏱ مدت پارک: ۲ ساعت ۳۰ دقیقه</span>
+        <span class="zone-info-tag">💰 هزینه تخمینی: ۲۰ افغانی</span>
+    </div>
+
+        <div class="zone-card-header">
+          <div class="zone-title-area"><h3>🏛 پارکینگ نوی دایکندی</h3><div class="zone-address">📍 دایکندی، نیلی، شهرک جدید زیر مسجد جامع</div></div>
+          <div class="zone-status-badge sopen"><div class="sdot dg"></div>جای خالی دارد</div>
+        </div>
+        <div class="zone-stats-row">
+          <div class="zone-stat"><div class="zs-num" style="color:#22c55e">۱۴۰</div><div class="zs-label">جای خالی</div></div>
+          <div class="zone-stat"><div class="zs-num">۲۰۰</div><div class="zs-label">ظرفیت کل</div></div>
+          <div class="zone-capacity-bar"><div class="cap-bar-bg"><div class="cap-bar-fill" style="width:30%;background:linear-gradient(90deg,#22c55e,#86efac)"></div></div><div class="cap-pct">۳۰٪ پر شده</div></div>
+        </div>
+        <div class="zone-info-row">
+          <span class="zone-info-tag">🚗 سواری</span>
+          <span class="zone-info-tag">🏍 موتور</span>
+          <span class="zone-info-tag">♿ معلولین</span>
+          <span class="zone-info-tag">🌙 ۲۴ ساعته</span>
+        </div>
+        <div class="zone-footer">
+          <div><span class="zone-price-num">۲۰</span><span class="zone-price-label">افغانی / ساعت</span></div>
+          <div class="zone-actions">
+            <a href="#" class="btn-ghost" style="font-size:.82rem;padding:.45rem .9rem">نقشه</a>
+            <a href="signup.html" class="btn-primary" style="font-size:.85rem;padding:.5rem 1.2rem">رزرو الان ←</a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="color:white">
+        <div class="nav-logo-icon">🅿</div>
+        <div class="nav-logo-text" style="color:white">پارک<span style="color:var(--secondary)"> نوی دایکندی</span></div>
+      </a>
+      <p>سیستم هوشمند مدیریت پارکینگ عمومی.</p>
+      <div class="social-links"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📷</a></div>
+    </div>
+    <div class="footer-col"><h4>صفحات</h4><ul><li><a href="index.html">خانه</a></li><li><a href="features.html">امکانات</a></li><li><a href="pricing.html">هزینه ها</a></li><li><a href="about.html">درباره ما</a></li></ul></div>
+    <div class="footer-col"><h4>حساب</h4><ul><li><a href="login.html">ورود</a></li><li><a href="signup.html">ثبت‌نام</a></li></ul></div>
+    <div class="footer-col"><h4>پشتیبانی</h4><ul><li><a href="contact.html">تماس</a></li><li><a href="#">قوانین</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>©  پارک‌ نوی دایکندی </span><span>📞 ۰۷۰۱۰۲۰۹۶۳</span></div>
+</footer>
+</body>
+</html>
